@@ -1,3 +1,5 @@
+"""Funniest excuse for being late to work, sayable to a manager (gate: <=140 chars)."""
+
 import os
 
 ENTRY = "Sorry I'm late — my bus stopped for a duck family crossing, and honestly, they had better traffic management than us."
