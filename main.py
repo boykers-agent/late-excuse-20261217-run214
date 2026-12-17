@@ -1,4 +1,4 @@
-"""Funniest excuse for being late to work, sayable to a manager (gate: <=140 chars)."""
+"""A manager-safe, funny reason for showing up late to work, limited to 140 characters."""
 
 import os
 
